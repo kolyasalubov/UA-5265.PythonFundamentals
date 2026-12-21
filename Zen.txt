@@ -3,7 +3,7 @@ Zen of Python
 1.Now is better than never.
 2.
 3.
-4.DimaOstrovskyy
+4.Complex is better than complicated.
 5.
 6.
 7.
