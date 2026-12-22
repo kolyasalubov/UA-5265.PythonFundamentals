@@ -8,6 +8,6 @@ Zen of Python
 6.
 7.Andrew11011
 8.
-9.vitalick002200-lab
+9.Although practicality beats purity.
 10.
 11.
