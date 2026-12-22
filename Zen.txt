@@ -6,7 +6,7 @@ Zen of Python
 4.Complex is better than complicated.
 5.Daryna-Liakhovska
 6.
-7.Andrew11011
+7.Now is better than never.
 8.
 9.Although practicality beats purity.
 10.
