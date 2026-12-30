@@ -1,31 +1,25 @@
+import math
+
 # завдання 1
 def largest_number(a, b):
     """Повертає більше число з двох"""
     return max(a, b)
 
-
-a = (input("Enter first number: "))
-b = (input("Enter second number: "))
+a = float(input("Enter first number: "))
+b = float(input("Enter second number: "))
 
 print(largest_number(a, b))
 
 
-
 # завдання 2
-import math
-
-
 def rectangle_area(a, b):
     return a * b
-
 
 def triangle_area(a, h):
     return a * h / 2
 
-
 def circle_area(r):
     return math.pi * r ** 2
-
 
 print("1. Rectangle")
 print("2. Triangle")
@@ -62,7 +56,6 @@ def count_characters(text):
             result[char] = 1
 
     return result
-
 
 text = input("Enter a string: ")
 print(count_characters(text))
